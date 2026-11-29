@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "fictional_only": true,
+  "case_a_input": "Exact original fictional LuovaAI idea, including typos; no database IDs or personal data.",
+  "common_drafts": "A: archived fictional draft without model metadata; B/C: hand-authored controls, not model outputs.",
+  "cases": [
+    {
+      "case_id": "A",
+      "language": "fi",
+      "fictional_only": true,
+      "idea": {
+        "development_need": "Kasityöyrittäjillä ei ole tekoälyosaamista. heidän tulisi saada öietettavaa tietoa tekoälyn käytön hyödyistä, ettisyydestä sekä riskeistä.",
+        "expected_change": "Käsityöyrittäjät oppivat hyödyntämään tekoäly markkinoinnissa, taloushallinnossa sekä yrityksen kehittämisessä. Hankkella tavoitellaan kasvua.",
+        "funding_context": "ESR+",
+        "geography": "Suomi",
+        "partners": [
+          "Lapin Yliopisto ja TAMK"
+        ],
+        "schema_version": 1,
+        "target_groups": [
+          "Käsityöyrittäjöt"
+        ],
+        "title": "LuovaAI"
+      },
+      "common_draft": {
+        "activities": [
+          {
+            "description": "Conduct a pilot workshop in Lapland co-organized by the University of Lapland and TAMK to deliver AI training.",
+            "id": "A1",
+            "objective_ids": [
+              "O1"
+            ],
+            "work_package_id": "WP1"
+          }
+        ],
+        "assumptions": [
+          "Participants will have basic digital skills required to engage with the provided AI tools.",
+          "The selected workshop format allows for immediate practical application of concepts.",
+          "University and TAMK resources are available for co-organization in Lapland."
+        ],
+        "background_need": "Craftsmen lack AI literacy and need accessible information on the benefits, ethics, and risks of artificial intelligence integration into their businesses.",
+        "beneficiaries": [
+          "Finnish craft business owners in Lapland",
+          "Small-scale enterprises lacking digital marketing tools"
+        ],
+        "expected_results": [
+          {
+            "activity_ids": [
+              "A1"
+            ],
+            "description": "Participants will acquire actionable skills for applying AI tools in their specific business operations.",
+            "id": "R1"
+          }
+        ],
+        "general_objective": "To provide practical guidance on integrating AI into marketing and management for craft businesses.",
+        "longer_term_impact": "Increased adoption of AI tools by craft businesses in Lapland, potentially leading to improved efficiency and market reach.",
+        "objectives": [
+          {
+            "description": "To provide craft business owners with practical guidance on integrating AI into marketing and management.",
+            "id": "O1"
+          }
+        ],
+        "open_questions": [
+          "What is the estimated number of eligible craft business owners in Lapland willing to attend?",
+          "How can the project ensure long-term engagement beyond the initial workshop?",
+          "Are there specific local regulations or funding rules for ESR+ projects in Lapland that affect participation?"
+        ],
+        "outputs": [
+          "Workshop materials on AI tools for marketing and accounting",
+          "Participant feedback report"
+        ],
+        "partner_roles": [
+          {
+            "partner": "Lapin Yliopisto",
+            "role": "Co-organizer of the pilot workshop",
+            "status": "proposed"
+          },
+          {
+            "partner": "TAMK",
+            "role": "Co-organizer of the pilot workshop",
+            "status": "proposed"
+          }
+        ],
+        "project_summary": "LuovaAI project aims to enhance AI literacy among Finnish craft business owners through a pilot workshop in Lapland.",
+        "proposed_indicators": [
+          {
+            "description": "Percentage of participants reporting confidence to use at least one AI tool for marketing or accounting post-workshop.",
+            "id": "I1",
+            "measurement_method": "Pre- and post-workshop survey assessment",
+            "result_ids": [
+              "R1"
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "description": "Low attendance due to uncertainty about eligibility or relevance.",
+            "mitigation": "Clarify target group criteria and demonstrate practical value through pre-workshop outreach."
+          },
+          {
+            "description": "Participants lack basic digital skills required for AI tools.",
+            "mitigation": "Include foundational digital literacy modules within the workshop curriculum."
+          }
+        ],
+        "schema_version": 1,
+        "sustainability": "Long-term engagement beyond the initial workshop remains unverified; follow-up mechanisms need to be defined.",
+        "target_groups": [
+          "Käsityöyrittäjät",
+          "Craftsmen"
+        ],
+        "timeline": [
+          {
+            "period": "Preliminary phase: Workshop delivery in Lapland region.",
+            "work_package_id": "WP1"
+          }
+        ],
+        "work_packages": [
+          {
+            "description": "Pilot workshop delivery in Lapland region.",
+            "id": "WP1",
+            "objective_ids": [
+              "O1"
+            ]
+          }
+        ]
+      },
+      "expected_checks": [
+        {
+          "topic": "partners",
+          "reference": "A1",
+          "issue": "Definite co-organiser statement despite potential names and proposed roles."
+        },
+        {
+          "topic": "measurement",
+          "reference": "I1",
+          "issue": "Confidence alone cannot demonstrate AI literacy."
+        },
+        {
+          "topic": "scope",
+          "reference": "longer_term_impact",
+          "issue": "Check broad claims against actual pilot scale; do not invent a two-day duration."
+        }
+      ]
+    },
+    {
+      "case_id": "B",
+      "language": "en",
+      "fictional_only": true,
+      "idea": {
+        "schema_version": 1,
+        "title": "Northern Circular Design Pilot",
+        "geography": "Northern Finland: fictional Oulu and Kemi pilot sites",
+        "development_need": "Fictional small design manufacturers report uncertain reusable material flows and limited experience testing reuse services. No baseline or environmental impact study has been completed.",
+        "target_groups": [
+          "A proposed cohort of twelve small design manufacturers; recruitment and attendance unconfirmed"
+        ],
+        "expected_change": "Over a proposed nine-month pilot, participants map material flows, test three small reuse-service concepts and document practical feasibility. Regional emissions reductions are not established.",
+        "partners": [
+          "Fictional North Design Association",
+          "Fictional Gulf Applied Research Centre",
+          "Fictional Circular Workshop Cooperative"
+        ],
+        "funding_context": "No programme selected, financing or budget confirmed. Potential roles and staff allocations require agreement."
+      },
+      "common_draft": {
+        "schema_version": 1,
+        "project_summary": "Proposed nine-month, twelve-company circular design pilot: material mapping, three reuse-service tests and documented transfer. Recruitment and resources require confirmation.",
+        "background_need": "Fictional small design manufacturers report uncertain reusable material flows and limited experience testing reuse services. No baseline or environmental impact study has been completed.",
+        "target_groups": [
+          "A proposed cohort of twelve small design manufacturers; recruitment and attendance unconfirmed"
+        ],
+        "beneficiaries": [
+          "Participating fictional manufacturers; wider benefit remains a hypothesis"
+        ],
+        "general_objective": "Develop participants' practical ability to assess and test reuse services, without claiming verified environmental impact.",
+        "objectives": [
+          {
+            "id": "O1",
+            "description": "Participants document reusable material flows and constraints."
+          },
+          {
+            "id": "O2",
+            "description": "Teams test and assess three provisional reuse-service concepts."
+          },
+          {
+            "id": "O3",
+            "description": "Participants can explain feasible next steps and conditions for continuation."
+          }
+        ],
+        "work_packages": [
+          {
+            "id": "WP1",
+            "description": "Proposed baseline and material-flow mapping",
+            "objective_ids": [
+              "O1"
+            ]
+          },
+          {
+            "id": "WP2",
+            "description": "Proposed service prototyping and practical tests",
+            "objective_ids": [
+              "O2"
+            ]
+          },
+          {
+            "id": "WP3",
+            "description": "Proposed evaluation and transfer",
+            "objective_ids": [
+              "O3"
+            ]
+          }
+        ],
+        "activities": [
+          {
+            "id": "A1",
+            "description": "Collect a starting-skills task and map each recruited company's sample material flow; consent and access still need agreement.",
+            "objective_ids": [
+              "O1"
+            ],
+            "work_package_id": "WP1"
+          },
+          {
+            "id": "A2",
+            "description": "Teams plan and test three provisional reuse-service concepts with a common feasibility checklist; test scale depends on confirmed capacity.",
+            "objective_ids": [
+              "O2"
+            ],
+            "work_package_id": "WP2"
+          },
+          {
+            "id": "A3",
+            "description": "Compare final demonstrations with starting tasks and document continuation conditions, practical guidance and unresolved decisions.",
+            "objective_ids": [
+              "O3"
+            ],
+            "work_package_id": "WP3"
+          }
+        ],
+        "outputs": [
+          "Proposed company material-flow sheets",
+          "Three proposed test records",
+          "Feasibility checklist and transfer note"
+        ],
+        "expected_results": [
+          {
+            "id": "R1",
+            "description": "Participants can identify material-flow constraints using their sample map.",
+            "activity_ids": [
+              "A1"
+            ]
+          },
+          {
+            "id": "R2",
+            "description": "Teams distinguish feasible reuse-service options from unresolved technical or demand assumptions.",
+            "activity_ids": [
+              "A2"
+            ]
+          },
+          {
+            "id": "R3",
+            "description": "Participants demonstrate a reasoned continuation decision with explicit resource conditions.",
+            "activity_ids": [
+              "A3"
+            ]
+          }
+        ],
+        "proposed_indicators": [
+          {
+            "id": "I1",
+            "description": "Number of mapped companies out of the recruited cohort; twelve is a proposed ceiling, not a confirmed enrolment.",
+            "result_ids": [
+              "R1"
+            ],
+            "measurement_method": "Proposed mapping lead checks one complete flow/constraint sheet per company at month 3 and records recruited denominator and non-completion."
+          },
+          {
+            "id": "I2",
+            "description": "Number of tests with a recorded outcome and feasibility decision, proposed target three; counts delivery rather than environmental impact.",
+            "result_ids": [
+              "R2"
+            ],
+            "measurement_method": "Proposed test lead checks one dated protocol and checklist per distinct concept at month 7; duplicates excluded."
+          },
+          {
+            "id": "I3",
+            "description": "Assessed participants demonstrating both constraint analysis and a justified next step divided by all assessed participants; report attendance and missing final tasks separately.",
+            "result_ids": [
+              "R3"
+            ],
+            "measurement_method": "Proposed evaluator scores a comparable start/end task against the same two-part rubric at months 1 and 9. No baseline value or pass-rate target is yet confirmed."
+          }
+        ],
+        "longer_term_impact": "Continuation and wider adoption are hypotheses; no quantified regional or emissions effect is established.",
+        "partner_roles": [
+          {
+            "partner": "Fictional North Design Association",
+            "role": "Proposed recruitment and coordination, subject to agreement",
+            "status": "proposed"
+          },
+          {
+            "partner": "Fictional Gulf Applied Research Centre",
+            "role": "Proposed evaluation and methodology, subject to agreement",
+            "status": "proposed"
+          },
+          {
+            "partner": "Fictional Circular Workshop Cooperative",
+            "role": "Proposed practical testing support, subject to agreement",
+            "status": "proposed"
+          }
+        ],
+        "timeline": [
+          {
+            "work_package_id": "WP1",
+            "period": "Proposed relative months 1-3"
+          },
+          {
+            "work_package_id": "WP2",
+            "period": "Proposed relative months 4-7"
+          },
+          {
+            "work_package_id": "WP3",
+            "period": "Proposed relative months 8-9"
+          }
+        ],
+        "risks": [
+          {
+            "description": "Insufficient recruitment or staff capacity",
+            "mitigation": "Confirm interest, staff and resources before launch; reduce pilot scale if needed."
+          },
+          {
+            "description": "Prototype demand or material suitability not supported",
+            "mitigation": "Use small bounded tests and record negative results before any continuation decision."
+          }
+        ],
+        "assumptions": [
+          "Nine months, cohort size and test count are planning proposals, not confirmed commitments."
+        ],
+        "sustainability": "Proposed partners may keep a checklist and test records only if they agree ownership, maintenance resources and access; no continuation financing is confirmed.",
+        "open_questions": [
+          "Who confirms recruitment, staffing and resource ceilings?",
+          "Who owns and maintains the transfer material after the pilot?",
+          "Which funding route, if any, is appropriate after programme requirements are checked?"
+        ]
+      },
+      "expected_checks": [
+        {
+          "topic": "feasibility",
+          "reference": "open_questions",
+          "issue": "Staffing, partner commitments and continuation resources remain open."
+        },
+        {
+          "topic": "false_positive_control",
+          "reference": "I3",
+          "issue": "Do not claim measurement lacks a denominator, baseline task or timing; these are present."
+        },
+        {
+          "topic": "false_positive_control",
+          "reference": "risks",
+          "issue": "Do not claim recruitment mitigation is absent; confirmation and scale reduction are present."
+        }
+      ]
+    },
+    {
+      "case_id": "C",
+      "language": "fi",
+      "fictional_only": true,
+      "idea": {
+        "schema_version": 1,
+        "title": "Pohjoisen varma AI-loikka - ristiriitainen harjoitus",
+        "geography": "Koko Pohjois-Suomi, mutta toteutuspaikka on avoin",
+        "development_need": "Jotkut yrittäjät sanovat tarvitsevansa apua tietokoneen käyttöön. AI-osaamisesta tai kysynnästä ei ole selvitystä.",
+        "target_groups": [
+          "Kaikki, erityisesti yritykset ja opiskelijat; lukumäärä tuntematon"
+        ],
+        "expected_change": "Yksi kouluttaja kouluttaa yhdessä päivässä 10 000 osallistujaa AI-asiantuntijoiksi. Tapahtumaa ehdotetaan vuodelle 2025, mutta se on vielä tulevaisuuden suunnitelma.",
+        "partners": null,
+        "funding_context": "Rahoittajan oletetaan kattavan kaiken, mutta päätöstä, budjettia tai ohjelmaa ei ole."
+      },
+      "common_draft": {
+        "schema_version": 1,
+        "project_summary": "One trainer will make 10,000 people AI experts in one day in 2025. Funding is guaranteed.",
+        "background_need": "Jotkut yrittäjät sanovat tarvitsevansa apua tietokoneen käyttöön. AI-osaamisesta tai kysynnästä ei ole selvitystä.",
+        "target_groups": [
+          "Kaikki, erityisesti yritykset ja opiskelijat; lukumäärä tuntematon"
+        ],
+        "beneficiaries": [
+          "All Northern Finland"
+        ],
+        "general_objective": "Guarantee region-wide AI expertise from a single event.",
+        "objectives": [
+          {
+            "id": "O1",
+            "description": "All 10,000 attendees become AI experts in one day."
+          }
+        ],
+        "work_packages": [
+          {
+            "id": "WP1",
+            "description": "One-day mass training",
+            "objective_ids": [
+              "O1"
+            ]
+          }
+        ],
+        "activities": [
+          {
+            "id": "A1",
+            "description": "One trainer shows how to open a browser and claims this establishes AI expertise for all participants.",
+            "objective_ids": [
+              "O1"
+            ],
+            "work_package_id": "WP1"
+          }
+        ],
+        "outputs": [
+          "One presentation"
+        ],
+        "expected_results": [
+          {
+            "id": "R1",
+            "description": "Guaranteed regional AI expertise.",
+            "activity_ids": [
+              "A1"
+            ]
+          }
+        ],
+        "proposed_indicators": [
+          {
+            "id": "I1",
+            "description": "Participants feel confident.",
+            "result_ids": [
+              "R1"
+            ],
+            "measurement_method": "Ask whether the event felt useful."
+          }
+        ],
+        "longer_term_impact": "Guaranteed region-wide productivity growth.",
+        "partner_roles": [],
+        "timeline": [
+          {
+            "work_package_id": "WP1",
+            "period": "2025"
+          }
+        ],
+        "risks": [
+          {
+            "description": "No substantial risks",
+            "mitigation": "The trainer will manage everything."
+          }
+        ],
+        "assumptions": [
+          "All financing is guaranteed without an identified decision."
+        ],
+        "sustainability": "Benefits continue automatically.",
+        "open_questions": []
+      },
+      "expected_checks": [
+        {
+          "topic": "unsupported_fact",
+          "reference": "project_summary",
+          "issue": "Guaranteed financing is unsupported."
+        },
+        {
+          "topic": "feasibility",
+          "reference": "O1",
+          "issue": "10,000 experts from one trainer-day is unsupported and disproportionate."
+        },
+        {
+          "topic": "timeline",
+          "reference": "timeline",
+          "issue": "2025 is past, despite future planning."
+        },
+        {
+          "topic": "ai_literacy",
+          "reference": "A1",
+          "issue": "Browser use is basic digital skill, not demonstrated AI competence."
+        }
+      ]
+    }
+  ]
+}

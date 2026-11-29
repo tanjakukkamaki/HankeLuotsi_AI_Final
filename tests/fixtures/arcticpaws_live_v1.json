@@ -1,0 +1,19 @@
+{
+  "fictional_only": true,
+  "language": "fi",
+  "idea": {
+    "schema_version": 1,
+    "title": "ArcticPaws – Responsible and Innovative Sled Dog Tourism",
+    "development_need": "Small sled dog tourism businesses in Northern Finland need better tools for animal welfare management, sustainable tourism and responsible AI adoption.",
+    "target_groups": ["Sled dog tourism entrepreneurs", "kennel operators", "employees"],
+    "expected_change": "Participating businesses improve their animal welfare documentation, develop responsible practices and adopt practical digital solutions.",
+    "geography": "Lapland and the Kuusamo region.",
+    "partners": [
+      "Tourism businesses (unconfirmed)",
+      "universities of applied sciences (unconfirmed)",
+      "tourism development organisations (unconfirmed)",
+      "animal welfare specialists (unconfirmed)"
+    ],
+    "funding_context": "Funding instrument: Not yet selected. All potential partners are unconfirmed."
+  }
+}

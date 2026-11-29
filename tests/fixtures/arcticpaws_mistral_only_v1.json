@@ -1,0 +1,96 @@
+{
+  "fictional_test_fixture": true,
+  "not_a_model_result": true,
+  "idea": {
+    "title": "ArcticPaws – Responsible and Innovative Sled Dog Tourism",
+    "development_need": "Small sled dog tourism businesses in Northern Finland need better tools for animal welfare management, sustainable tourism development, digital services and responsible AI adoption.",
+    "target_groups": ["Sled dog tourism entrepreneurs, kennel operators and employees."],
+    "expected_change": "Participating businesses improve animal welfare documentation, adopt responsible operational practices and test practical AI-assisted business solutions.",
+    "geography": "Lapland and the Kuusamo region in Northern Finland.",
+    "partners": ["Tourism companies", "Universities of applied sciences", "Tourism development organisations", "Animal welfare specialists; no partnerships are confirmed"],
+    "funding_context": "Early-stage development project. Funding instrument and eligibility requirements have not yet been confirmed."
+  },
+  "concept": {
+    "schema_version": 1,
+    "background_need": "Fictional reported need: Northern Finnish tourism operators want usable documentation and responsible AI practice. Evidence of their starting practices remains to be collected.",
+    "objectives": [
+      {"id": "O1", "description": "Develop participants' ability to maintain welfare documentation and justify responsible operational practices."},
+      {"id": "O2", "description": "Enable participants to critically assess a proposed AI-assisted tourism service using fictional data."}
+    ],
+    "target_groups": ["Sled dog tourism entrepreneurs, kennel operators and employees"],
+    "preliminary_activities": [
+      {"id": "A1", "description": "Proposed starting-practice assessment and co-design of a documentation checklist; specialist review must be arranged.", "objective_ids": ["O1"]},
+      {"id": "A2", "description": "Proposed peer practice using fictional operational records and an agreed documentation checklist.", "objective_ids": ["O1"]},
+      {"id": "A3", "description": "Proposed AI service exercise checking factual claims, privacy and human verification with fictional examples.", "objective_ids": ["O2"]}
+    ],
+    "expected_results": [
+      {"id": "R1", "description": "Participants can maintain consistent documentation and explain the changes made to a practice.", "activity_ids": ["A1", "A2"]},
+      {"id": "R2", "description": "Participants can detect unsupported AI claims and demonstrate human verification before reusing generated service text.", "activity_ids": ["A3"]}
+    ],
+    "proposed_indicators": [
+      {"id": "I1", "description": "Number of pilot businesses demonstrating the agreed documentation practice.", "result_ids": ["R1"], "measurement_method": "Count each assessed business once using a proposed specialist-reviewed checklist at pilot completion; starting level, recruitment and target remain to be agreed."},
+      {"id": "I2", "description": "Proportion demonstrating the agreed responsible AI verification task.", "result_ids": ["R2"], "measurement_method": "Proposed rule: successful participants divided by all enrolled pilot participants, retaining non-completions in the denominator. Observe a fictional task before and after practice; criterion and target need owner confirmation."}
+    ],
+    "assumptions": ["Recruitment, specialist input, resources and tool access are not confirmed."],
+    "open_questions": ["Which businesses will join and what starting level should be recorded?", "Who can confirm specialist review and a feasible delivery schedule?"]
+  },
+  "draft": {
+    "schema_version": 1,
+    "project_summary": "Proposed fictional ArcticPaws pilot connecting welfare documentation, responsible operational practices and critical AI use in Northern Finnish sled dog tourism.",
+    "background_need": "Fictional reported need: Northern Finnish tourism operators want usable documentation and responsible AI practice. Evidence of their starting practices remains to be collected.",
+    "target_groups": ["Sled dog tourism entrepreneurs, kennel operators and employees"],
+    "beneficiaries": ["Participating fictional tourism operators and employees; wider effects are hypotheses"],
+    "general_objective": "Support practical improvement in documentation and responsible AI use without certifying animal welfare, funding eligibility or wider business effects.",
+    "objectives": [
+      {"id": "O1", "description": "Develop participants' ability to maintain welfare documentation and justify responsible operational practices."},
+      {"id": "O2", "description": "Enable participants to critically assess a proposed AI-assisted tourism service using fictional data."}
+    ],
+    "work_packages": [
+      {"id": "WP1", "description": "Proposed starting-practice assessment and documentation co-design", "objective_ids": ["O1"]},
+      {"id": "WP2", "description": "Proposed peer practice and documentation pilot", "objective_ids": ["O1"]},
+      {"id": "WP3", "description": "Proposed responsible AI exercise and evaluation", "objective_ids": ["O2"]}
+    ],
+    "activities": [
+      {"id": "A1", "description": "Proposed starting-practice assessment and co-design of a documentation checklist; specialist review must be arranged.", "objective_ids": ["O1"], "work_package_id": "WP1"},
+      {"id": "A2", "description": "Proposed peer practice using fictional operational records and an agreed documentation checklist.", "objective_ids": ["O1"], "work_package_id": "WP2"},
+      {"id": "A3", "description": "Proposed AI service exercise checking factual claims, privacy and human verification with fictional examples.", "objective_ids": ["O2"], "work_package_id": "WP3"}
+    ],
+    "outputs": ["Proposed documentation-checklist template", "Fictional operational examples", "Responsible AI exercise card and short evaluation memo"],
+    "expected_results": [
+      {"id": "R1", "description": "Participants can maintain consistent documentation and explain the changes made to a practice.", "activity_ids": ["A1", "A2"]},
+      {"id": "R2", "description": "Participants can detect unsupported AI claims and demonstrate human verification before reusing generated service text.", "activity_ids": ["A3"]}
+    ],
+    "proposed_indicators": [
+      {"id": "I1", "description": "Number of pilot businesses demonstrating the agreed documentation practice.", "result_ids": ["R1"], "measurement_method": "Count each assessed business once using a proposed specialist-reviewed checklist at pilot completion; starting level, recruitment and target remain to be agreed."},
+      {"id": "I2", "description": "Proportion demonstrating the agreed responsible AI verification task.", "result_ids": ["R2"], "measurement_method": "Proposed rule: successful participants divided by all enrolled pilot participants, retaining non-completions in the denominator. Observe a fictional task before and after practice; criterion and target need owner confirmation."}
+    ],
+    "longer_term_impact": "Continued responsible practice and service improvement are possible outcomes to examine, not verified regional or sales effects.",
+    "partner_roles": [
+      {"partner": "Tourism companies", "role": "Proposed recruitment and practice-testing participants; availability must be confirmed", "status": "proposed"},
+      {"partner": "Universities of applied sciences", "role": "Proposed facilitation and evaluation support; no commitment is recorded", "status": "proposed"},
+      {"partner": "Animal welfare specialists", "role": "Proposed specialist review of documentation scope; expertise and availability must be confirmed", "status": "proposed"}
+    ],
+    "timeline": [
+      {"work_package_id": "WP1", "period": "Proposed discovery phase before practice; dates and resources unconfirmed"},
+      {"work_package_id": "WP2", "period": "Proposed practice phase after checklist agreement; dates unconfirmed"},
+      {"work_package_id": "WP3", "period": "Proposed pilot and follow-up phase; dates unconfirmed"}
+    ],
+    "risks": [
+      {"description": "Recruitment or specialist availability may limit delivery.", "mitigation": "Confirm capacity before setting targets and schedule; keep scope provisional."},
+      {"description": "AI-generated material may contain unsupported claims or unsuitable data.", "mitigation": "Use fictional examples and require human checking; no automated operational decisions are proposed."}
+    ],
+    "assumptions": ["No partnership, budget, programme or eligibility has been confirmed."],
+    "sustainability": "Proposed reuse depends on agreeing template ownership, participant capacity and a feasible follow-up arrangement.",
+    "open_questions": ["Which businesses will join and what starting level should be recorded?", "Who can confirm specialist review and a feasible delivery schedule?", "Who will own the templates and confirm resources?"]
+  },
+  "review": {
+    "schema_version": 1,
+    "strengths": ["The fictional proposal separates produced materials from demonstrated changes and keeps partners unconfirmed."],
+    "findings": [
+      {"reference": "open_questions", "evidence_quote": "Which businesses will join and what starting level should be recorded?", "observation": "Recruitment and baseline are acknowledged decisions. They need owners before targets and a delivery schedule can be finalised.", "suggestion": "Agree a recruitment owner and starting-practice assessment before confirming the pilot target; do not invent a participant count.", "severity": "question"}
+    ],
+    "missing_information": ["Owner decisions on recruitment, resources and measurement criteria"],
+    "overall_assessment": "Offline hand-authored test review only. The proposed early plan requires human decisions, not automatic approval or eligibility certification.",
+    "uncertainties": ["No actual model quality or real operational effect is demonstrated by this synthetic fixture."]
+  }
+}

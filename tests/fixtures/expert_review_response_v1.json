@@ -1,0 +1,264 @@
+{
+  "authorship": "Hand-authored offline transport/validation control, NOT a Mistral or Qwen output or quality result.",
+  "source_case_id": "S2",
+  "response": {
+    "schema_version": "expert_review_response_v1",
+    "candidate_status": "unapproved_proposal",
+    "domains": [
+      {
+        "domain": "need_evidence",
+        "status": "needs_confirmation",
+        "evidence_ids": [
+          "E2"
+        ],
+        "assessment": "Fictional hand-authored control: inspect the cited text and confirm the relevant planning decision; no independent verification."
+      },
+      {
+        "domain": "objectives",
+        "status": "needs_confirmation",
+        "evidence_ids": [
+          "E5"
+        ],
+        "assessment": "Fictional hand-authored control: inspect the cited text and confirm the relevant planning decision; no independent verification."
+      },
+      {
+        "domain": "target_groups",
+        "status": "needs_confirmation",
+        "evidence_ids": [
+          "E3"
+        ],
+        "assessment": "Fictional hand-authored control: inspect the cited text and confirm the relevant planning decision; no independent verification."
+      },
+      {
+        "domain": "implementation",
+        "status": "needs_confirmation",
+        "evidence_ids": [
+          "E7"
+        ],
+        "assessment": "Fictional hand-authored control: inspect the cited text and confirm the relevant planning decision; no independent verification."
+      },
+      {
+        "domain": "responsibilities",
+        "status": "needs_confirmation",
+        "evidence_ids": [
+          "E13"
+        ],
+        "assessment": "Fictional hand-authored control: inspect the cited text and confirm the relevant planning decision; no independent verification."
+      },
+      {
+        "domain": "activities_deliverables",
+        "status": "needs_confirmation",
+        "evidence_ids": [
+          "E9"
+        ],
+        "assessment": "Fictional hand-authored control: inspect the cited text and confirm the relevant planning decision; no independent verification."
+      },
+      {
+        "domain": "results_indicators",
+        "status": "needs_confirmation",
+        "evidence_ids": [
+          "E11"
+        ],
+        "assessment": "Fictional hand-authored control: inspect the cited text and confirm the relevant planning decision; no independent verification."
+      },
+      {
+        "domain": "impact_proportionality",
+        "status": "needs_confirmation",
+        "evidence_ids": [
+          "E12"
+        ],
+        "assessment": "Fictional hand-authored control: inspect the cited text and confirm the relevant planning decision; no independent verification."
+      },
+      {
+        "domain": "timeline",
+        "status": "needs_confirmation",
+        "evidence_ids": [
+          "E14"
+        ],
+        "assessment": "Fictional hand-authored control: inspect the cited text and confirm the relevant planning decision; no independent verification."
+      },
+      {
+        "domain": "risks",
+        "status": "needs_confirmation",
+        "evidence_ids": [
+          "E15"
+        ],
+        "assessment": "Fictional hand-authored control: inspect the cited text and confirm the relevant planning decision; no independent verification."
+      },
+      {
+        "domain": "sustainability",
+        "status": "needs_confirmation",
+        "evidence_ids": [
+          "E17"
+        ],
+        "assessment": "Fictional hand-authored control: inspect the cited text and confirm the relevant planning decision; no independent verification."
+      },
+      {
+        "domain": "missing_information",
+        "status": "needs_confirmation",
+        "evidence_ids": [
+          "E18"
+        ],
+        "assessment": "Fictional hand-authored control: inspect the cited text and confirm the relevant planning decision; no independent verification."
+      }
+    ],
+    "review": {
+      "strengths": [
+        "An O1-A1-R1-I1 link chain is present; this is only a structural strength."
+      ],
+      "findings": [
+        {
+          "evidence_id": "E12",
+          "observation": "The regional economic promise is unsupported by the single short workshop; this leaves the proposed impact pathway unsubstantiated.",
+          "suggestion": "Narrow the promise to a pilot or identify an evidenced support and follow-up mechanism. A human must confirm reach, capacity and ownership.",
+          "severity": "major"
+        },
+        {
+          "evidence_id": "E23",
+          "observation": "The role is only a status label; delivery and assessment ownership cannot be inferred from it.",
+          "suggestion": "Describe proposed tasks and deliverables separately from role status. A human must confirm named ownership, capacity and commitment.",
+          "severity": "major"
+        },
+        {
+          "evidence_id": "E14",
+          "observation": "The recorded 2025 period precedes the planning reference date; a future implementation schedule is not established.",
+          "suggestion": "Agree a future schedule or label the entry historical. A human must confirm intended execution dates.",
+          "severity": "major"
+        },
+        {
+          "evidence_id": "E22",
+          "observation": "The usage survey does not specify a denominator or skill criterion; it cannot establish demonstrated responsible use by itself.",
+          "suggestion": "Agree population, criterion, method and timing. A human must confirm the rubric and any follow-up design.",
+          "severity": "major"
+        }
+      ],
+      "missing_information": [],
+      "overall_assessment": "Major scope, ownership, timing and measurement decisions remain. This hand-authored fixture is not an observed expert model assessment.",
+      "uncertainties": [
+        "Only fictional supplied statements were inspected; no independent facts verified."
+      ]
+    },
+    "candidate": {
+      "schema_version": 1,
+      "generation_metadata": null,
+      "project_summary": "Proposed bounded responsible-AI workshop pilot for fictional creative microbusinesses; regional economic benefits remain unverified.",
+      "background_need": "Small creative businesses in Northern Finland lack practical skills for responsible AI integration. Existing training is often too theoretical or not tailored to local microbusinesses' specific workflows.",
+      "target_groups": [
+        "Creative microbusinesses",
+        "Community organisations"
+      ],
+      "beneficiaries": [
+        "Local cultural professionals",
+        "Small creative enterprises in Northern Finland",
+        "Community-based cultural groups"
+      ],
+      "general_objective": "Support participating creative microbusinesses in demonstrating one bounded responsible AI-assisted task, without claiming regional competitiveness effects.",
+      "objectives": [
+        {
+          "id": "O1",
+          "description": "Enable microbusinesses to adopt one responsible AI-supported workflow."
+        }
+      ],
+      "work_packages": [
+        {
+          "id": "WP1",
+          "description": "Deliver targeted AI skills training and peer support for creative sectors.",
+          "objective_ids": [
+            "O1"
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "id": "A1",
+          "description": "Deliver a two-day workshop on ethical AI tools for local creative sectors.",
+          "objective_ids": [
+            "O1"
+          ],
+          "work_package_id": "WP1"
+        }
+      ],
+      "outputs": [
+        "Workshop exercise booklet and completed responsible-use demonstration checklists"
+      ],
+      "expected_results": [
+        {
+          "id": "R1",
+          "description": "Participants implement at least one new responsible AI practice in their daily work.",
+          "activity_ids": [
+            "A1"
+          ]
+        }
+      ],
+      "proposed_indicators": [
+        {
+          "id": "I1",
+          "description": "Proportion of assessed participants meeting the agreed responsible-use checklist.",
+          "result_ids": [
+            "R1"
+          ],
+          "measurement_method": "The proposed facilitator observes a demonstration at workshop end using an agreed rubric; successful unique participants divided by all assessed participants. Confirm starting level, rubric, target and any later follow-up before implementation."
+        }
+      ],
+      "longer_term_impact": "Possible later adoption is a hypothesis requiring follow-up. This short pilot does not establish regional competitiveness or productivity effects.",
+      "partner_roles": [
+        {
+          "partner": "Local development organisations",
+          "role": "Proposed recruitment and workshop-support tasks; owner must confirm task allocation, capacity and commitment before assigning any responsibility.",
+          "status": "proposed"
+        },
+        {
+          "partner": "Creative industry associations",
+          "role": "Proposed recruitment and workshop-support tasks; owner must confirm task allocation, capacity and commitment before assigning any responsibility.",
+          "status": "proposed"
+        }
+      ],
+      "timeline": [
+        {
+          "work_package_id": "WP1",
+          "period": "Proposed preparation, two-day delivery and later follow-up phases; confirm relative durations and calendar dates."
+        }
+      ],
+      "risks": [
+        {
+          "description": "Low uptake of AI tools by participants due to lack of prior experience.",
+          "mitigation": "Include foundational digital literacy modules within the two-day workshop."
+        },
+        {
+          "description": "Limited availability of local creative microbusinesses for training.",
+          "mitigation": "Partner with regional associations to mobilise additional participants."
+        }
+      ],
+      "assumptions": [
+        "Participants have basic computer literacy but lack specific AI knowledge.",
+        "Local partners will facilitate participant recruitment and attendance.",
+        "Workshop content can be adapted to diverse creative sectors (e.g., design, crafts, events)."
+      ],
+      "sustainability": "Training materials and peer networks developed during the project will remain accessible to participants for ongoing professional development.",
+      "open_questions": [
+        "Who can own WP1 delivery and assessment, with what capacity?",
+        "What starting checklist, measurement criterion, participant reach and later follow-up are agreed?",
+        "Can a bounded workshop deliver the desired adoption, or is additional support needed?"
+      ]
+    },
+    "changes": [
+      {
+        "fields": [
+          "general_objective",
+          "longer_term_impact",
+          "open_questions",
+          "outputs",
+          "partner_roles",
+          "project_summary",
+          "proposed_indicators",
+          "timeline"
+        ],
+        "rationale": "Proposed narrower pilot, concrete artifacts, operational measurement and explicit unknown responsibilities; the original user statements remain separately preserved.",
+        "human_confirmation": "Confirm intervention scope, task owners, resources, calendar dates, reach, criteria and follow-up. No changes have been approved."
+      }
+    ],
+    "human_decisions": [
+      "Decide whether the bounded workshop and proposed follow-up can support the original desired adoption; confirm all assignments and measurement decisions before approval."
+    ]
+  }
+}
